@@ -1,0 +1,10 @@
+name: cidr
+description: A small Dart library that parses CIDR notation and checks whether an IP address is inside a CIDR range. Supports IPv4 and IPv6.
+version: '1.0.0'
+repository: https://github.com/the-plash/dart-cidr
+
+environment:
+  sdk: ^3.10.0
+
+dev_dependencies:
+  test: ^1.24.0
